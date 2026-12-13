@@ -1,0 +1,7 @@
+build-manual/
+build-tests/
+**/build/
+.gradle/
+.idea/
+local.properties
+*.keystore
